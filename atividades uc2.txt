@@ -1,0 +1,11 @@
+atividades uc2
+Valentina Locatelli - 25-2N
+ 
+1.m  (digitar no pesquisar) GitBash
+2.  cat pokemons.txt
+3.  grep Joltik pokemons.txt
+4.  grep -B 2 Pikachu pokemons.txt
+5.  grep -A 3 Pikachu pokemons.txt
+6.  head -n 151 pokemons.txt
+7.  tail -n 100 pokemons.txt
+
